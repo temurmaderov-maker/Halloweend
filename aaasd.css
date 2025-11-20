@@ -1,4 +1,9 @@
+@
+
+
+
 :root{
+    --qor:#00000088;
     --oq: #fff;
 }
 
@@ -63,4 +68,72 @@ border: 3px solid #ff693a ;
    }
 
 
+}
+
+
+.header
+{
+    display: flex;
+}
+
+
+.qqqq{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.div11{
+    max-width: 542px;
+    width: 100%;
+    color: #ffffff;
+    h1{
+    margin-top: 20%;
+    margin-left: e;
+    }
+}
+.scroll{
+    width: 50px;
+    height: 50px;
+   background: #000;
+color: var(--oq);
+text-align: center;
+margin: 0 auto;
+font-size: 30px;
+padding: 5px;
+border-radius: 50px;
+position: relative;
+
+}
+.scroll::after{
+    content:"" ;
+position: absolute;
+bottom: 22%;
+left: 45%;
+width: 5px;
+height: 35px;
+background: rgb(255, 0, 242);
+transition: 0.5;
+}
+.scroll:hover::after{
+    bottom: 15%;
+    left: 57%;
+    width: 3px;
+    height: 15px;
+    transform: rotate(45deg);
+}
+.scroll::before{
+    content:"" ;
+position: absolute;
+bottom: 22%;
+right: 45%;
+width: 5px;
+height: 35px;
+background: rgb(255, 0, 242);
+transition: 0.5;
+}.scroll:hover::before{
+    bottom: 15%;
+    right: 57%;
+    width: 3px;
+    height: 15px;
+    transform: rotate(-45deg);
 }
